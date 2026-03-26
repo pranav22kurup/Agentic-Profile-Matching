@@ -1,0 +1,13 @@
+langchain
+langgraph
+langchain-openai
+langchain-community
+faiss-cpu
+pydantic
+openai
+python-dotenv
+streamlit
+pandas
+fastapi
+uvicorn
+pip
